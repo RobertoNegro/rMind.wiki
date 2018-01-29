@@ -41,5 +41,8 @@ Per quanto riguarda le stories mi son appoggiato sul servizio offerto da Trello 
 E' possibile interagire con un API esposta di rMind per effettuare le stesse identiche operazioni che son possibili dalla pagina web. A dire il vero, le pagine web stesse si affidano alle API esposte. 
 Per una descrizione dettagliata con esempi e informazioni consultare la pagina di rMind su Apiary: [https://rmind.docs.apiary.io/](https://rmind.docs.apiary.io/)
 
+# Test cases
+Per quanto riguarda il testing, è stato utilizzato Jest per effettuare un 100% branch coverage (che implica 100% statement coverage) del modello utilizzato per la gestione dell'utente (autenticazione, creazione, lettura, modifica, eliminazione). Per ottenere tale risultato è stato scelto un approccio "gray box testing" e sono stati studiati 58 test cases in grado di verificare la correttezza di almeno un valore per ogni equivalence partition. Per avviare il testing è sufficiente eseguire il comando _npm test_ da terminale.
+
 # Who's made what
 Forse un po' inutile dirlo, essendo un progetto svolto singolarmente dietro ad ogni creazione l'autore è sempre lo stesso.
